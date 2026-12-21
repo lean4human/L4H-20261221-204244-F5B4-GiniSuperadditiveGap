@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "8ef251e96c8f53635665ddf0896ce315ebd4d2927d4decf4c9c7761e0709f41c",
-      "source": {
-        "revision": "5026d5bc2c67bef43136e45d1e7ebe48c3ac7707",
-        "path": "README.md",
-        "sha256": "75f1afdd92989c2f3110b0468196c818dcfd68ed39abad69034b83cca73d6e61",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Pages 10–11, Appendix C, Property 2, Equations C1–C4",
-        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula."
-      },
       "reading": {
         "en": {
           "statement": "Let $h(x)=1-\\sqrt{1-x^2}$. For all real $x,y\\ge0$ with $x^2+y^2\\le1$, $F(x,y)=h(\\sqrt{x^2+y^2})-h(x)-h(y)\\ge0$, and $F(x,y)=0$ if and only if $xy=0$.",
@@ -38,7 +23,46 @@
           "title": "Gini 标量函数的超可加性与等号条件",
           "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The axes, the entire circular boundary, and the origin are all included.",
+        "correspondence": {
+          "conclusion": "Let $h(x)=1-\\sqrt{1-x^2}$. For all real $x,y\\ge0$ with $x^2+y^2\\le1$, $F(x,y)=h(\\sqrt{x^2+y^2})-h(x)-h(y)\\ge0$, and $F(x,y)=0$ if and only if $xy=0$.",
+          "correspondence": "Property two establishes the inequality and its exact equality condition. The independent Lean proof uses a comparison of nonnegative square roots and their squares on the full closed domain.",
+          "definitions": "The variables are real and the full closed nonnegative quarter disk is included. All square roots are the nonnegative real square root.",
+          "hypotheses": "The variables are real and the full closed nonnegative quarter disk is included. All square roots are the nonnegative real square root.",
+          "reviewer": "site-review-4xgwKsMGPt30Ti6MzDvRqXlrtNiaeaOOk07bZN-iKHk",
+          "scope": "Pages 10–11, Appendix C, Property 2, Equations C1–C4",
+          "source_statement": "Let $h(x)=1-\\sqrt{1-x^2}$. For all real $x,y\\ge0$ with $x^2+y^2\\le1$, $F(x,y)=h(\\sqrt{x^2+y^2})-h(x)-h(y)\\ge0$, and $F(x,y)=0$ if and only if $xy=0$."
+        },
+        "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+        "domains": "The variables are real and the full closed nonnegative quarter disk is included. All square roots are the nonnegative real square root.",
+        "evidence": {
+          "audit_sha256": "f7ab5080cd9166482f007378230480c1b86c056fd56b6f711e99c3be4d3c3008",
+          "owner_pull_request": 1,
+          "proposal_sha256": "05cb6e8e8159006e236034cd97f78761b7437ebd637ada2b9463dcd45fb3e29b"
+        },
+        "nonvacuity": "At (0,1) equality holds. At (1/2,1/2), the product is positive and the gap is strictly positive by the proved equivalence.",
+        "preparer": "site-publication-5026d5bc2c67bef43136e45d1e7ebe48c3ac7707",
+        "reviewer": "site-review-4xgwKsMGPt30Ti6MzDvRqXlrtNiaeaOOk07bZN-iKHk",
+        "source_sha256": "75f1afdd92989c2f3110b0468196c818dcfd68ed39abad69034b83cca73d6e61",
+        "target_digest": "8ef251e96c8f53635665ddf0896ce315ebd4d2927d4decf4c9c7761e0709f41c"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Pages 10–11, Appendix C, Property 2, Equations C1–C4",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula.",
+        "revision": "5026d5bc2c67bef43136e45d1e7ebe48c3ac7707",
+        "sha256": "75f1afdd92989c2f3110b0468196c818dcfd68ed39abad69034b83cca73d6e61"
+      },
+      "state": "ready",
+      "target_digest": "8ef251e96c8f53635665ddf0896ce315ebd4d2927d4decf4c9c7761e0709f41c"
     }
   }
 }
