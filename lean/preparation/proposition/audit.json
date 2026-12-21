@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At three fifths and four fifths the gap is two fifths. At zero and one it is zero.",
+      "clause": "giniSuperadditiveGap",
+      "conclusion": "The inequality and equivalence with zero product are jointly required.",
+      "definitions": "The gap subtracts both scalar values from the value at the Euclidean length.",
+      "dependencies": "Real square roots are nonnegative. The disk inequality keeps all the nested radicands nonnegative.",
+      "hypotheses": "Both coordinates are nonnegative and their squared sum is at most one.",
+      "nonvacuity": "The origin and every pair of positive entries with length at most one are allowed.",
+      "quantifiers": "Two real variables are universally quantified over the nonnegative quarter disk.",
+      "scope_and_credit": "Pages 10 and 11, Appendix C, Property 2 is credited to the original byline and includes equality on both axes.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "05cb6e8e8159006e236034cd97f78761b7437ebd637ada2b9463dcd45fb3e29b",
+  "repository": "lean4human/L4H-20261221-204244-F5B4-GiniSuperadditiveGap",
+  "reviewer_operation": "site-review-4xgwKsMGPt30Ti6MzDvRqXlrtNiaeaOOk07bZN-iKHk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Property 2 spans pages 10 and 11. In C2 compare the sum of the two radicals with one plus the joint radical. After squaring, comparison reduces to the product of the two radicals against the joint radical. The difference of their squares is the square of the product of the coordinates. This proves precisely the proposed equivalence even on the circular boundary. Both languages preserve the endpoint cases.",
+  "source_digest": "75f1afdd92989c2f3110b0468196c818dcfd68ed39abad69034b83cca73d6e61",
+  "target_id": "proposition"
+}
